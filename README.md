@@ -166,7 +166,7 @@ docker-compose up -d
 
 ## 👤 Author
 
-**Sahil** — B.Tech student, aiming for FAANG-level engineering. Built spec-first, test-driven, production-grade.
+**Sarvani** — B.Tech student, aiming for FAANG-level engineering. Built spec-first, test-driven, production-grade.
 
 > *"A generic idea built with surgical engineering precision beats a novel idea built sloppily."*
 "# Spendsense-Plan" 
